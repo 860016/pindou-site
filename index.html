@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>拼豆图纸实验室 · 一颗豆子的完整指南</title>
+<meta name="description" content="拼豆入门官网：认识拼豆、准备材料工具、掌握摆豆与熨烫技术、学会调整与修复常见问题，并提供在线虚拟拼豆板。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 顶部导航 -->
+<header class="site-header" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="拼豆实验室首页">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="brand-text">拼豆实验室</span>
+      <span class="version-pill" data-project-version>v1.0.0</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#about">认识拼豆</a>
+      <a href="#tools">材料工具</a>
+      <a href="#process">制作流程</a>
+      <a href="#ironing">熨烫技术</a>
+      <a href="#adjust">调整修复</a>
+      <a href="#demo">在线试拼</a>
+      <a href="#faq">常见问题</a>
+      <a href="#opensource">开源信息</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- 首屏 -->
+<section class="hero">
+  <div class="hero-glow glow-one" aria-hidden="true"></div>
+  <div class="hero-glow glow-two" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> 拼豆入门 · 从一颗豆子开始</p>
+      <h1>把颜色，<br>拼成<span class="hl">看得见的快乐</span></h1>
+      <p class="hero-desc">拼豆是一种用彩色塑料颗粒在模板上排成图案，再经加热熨烫熔合定型的手工。这一站收录从选豆、排版、熨烫到调整修复的完整入门指南。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#process">开始学习 <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#demo">在线试拼</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>5 mm</dt><dd>常见颗粒直径</dd></div>
+        <div><dt>2.6 mm</dt><dd>迷你颗粒规格</dd></div>
+        <div><dt>120–150℃</dt><dd>参考熨烫温度</dd></div>
+      </dl>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="board-frame">
+        <div class="board-head"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span><span class="board-title">今日份小爱心</span></div>
+        <div class="mini-board" id="heroBoard"></div>
+        <div class="board-foot"><span class="tag">标准 5 mm</span><span class="tag">正面熨 · 标准融合</span></div>
+      </div>
+      <div class="float-chip chip-one">配色 6 色</div>
+      <div class="float-chip chip-two">熨烫 20 秒</div>
+      <div class="float-chip chip-three">完成 ✓</div>
+    </div>
+  </div>
+  <div class="wrap scroll-hint"><span></span> 向下滚动，开始探索</div>
+</section>
+
+<!-- 认识拼豆 -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="section-kicker">01 / WHAT IS IT</p>
+      <h2>认识拼豆</h2>
+      <p>它也叫熔豆、熨豆、豆豆画，英文常称 Fuse Beads / Perler Beads。原理很简单：<strong>排列 → 加热 → 熔合 → 定型</strong>，不需要胶水，也不需要复杂的工具。</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <div class="icon-box icon-coral" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </div>
+        <h3>像素画一样的表现力</h3>
+        <p>每一颗豆子就是一个“像素”。图案可简可繁，从简单图标到大幅装饰画，都能用格子精确还原。</p>
+      </article>
+      <article class="feature-card">
+        <div class="icon-box icon-teal" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2.5c1.2 3 4.5 4.4 4.5 8.2A4.5 4.5 0 0 1 12 15a4.5 4.5 0 0 1-4.5-4.3C7.5 6.9 10.8 5.5 12 2.5Z"/><path d="M7 18.5h10"/></svg>
+        </div>
+        <h3>低温热熔即成型</h3>
+        <p>颗粒受热后相互粘合，冷却后变成一整片。不同熔合程度带来完全不同的质感，可自由控制。</p>
+      </article>
+      <article class="feature-card">
+        <div class="icon-box icon-violet" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 8a4.5 4.5 0 0 1 7.5 3C19.5 16.4 12 21 12 21Z"/></svg>
+        </div>
+        <h3>既好看，也好用</h3>
+        <p>成品可以做钥匙扣、冰箱贴、杯垫、摆件和挂画；进阶玩法还能拼出笔筒、收纳盒等立体作品。</p>
+      </article>
+    </div>
+
+    <div class="spec-card">
+      <h3>常见规格怎么选？</h3>
+      <div class="spec-table" role="table" aria-label="拼豆规格对比">
+        <div class="spec-row spec-head" role="row"><span>规格</span><span>特点</span><span>适合</span></div>
+        <div class="spec-row" role="row"><span><b>标准豆 5 mm</b></span><span>手感适中、好拿好放，图案细节够用</span><span>新手首选、绝大多数图纸</span></div>
+        <div class="spec-row" role="row"><span><b>迷你豆 2.6 mm</b></span><span>颗粒小、精度高，但摆豆更费眼力</span><span>大幅精细作品、进阶玩家</span></div>
+        <div class="spec-row" role="row"><span><b>异形豆</b></span><span>方形、三角、圆形、透明、夜光、珠光等</span><span>点缀局部、增加肌理和光泽</span></div>
+      </div>
+      <p class="spec-note">选购提示：不同品牌的色号体系并不通用。同一件作品尽量使用同一品牌，并在购买前确认色卡。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 材料工具 -->
+<section class="section section-alt" id="tools">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="section-kicker">02 / TOOLKIT</p>
+      <h2>材料与工具</h2>
+      <p>入门门槛很低：一套颗粒、一块底板、一把熨斗就能开始。下面这些工具能让过程更顺手。</p>
+    </div>
+    <div class="tool-grid">
+      <article class="tool-card">
+        <div class="tool-icon"><span class="beads-ico" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <h3>拼豆颗粒</h3>
+        <p>PE / PP 材质的彩色小颗粒，按色号分装。新手建议先入 30–50 色的基础套装，比零散购买更划算。</p>
+        <span class="tool-tip">要点：同作品尽量同品牌</span>
+      </article>
+      <article class="tool-card">
+        <div class="tool-icon"><span class="board-ico" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <h3>拼豆模板（底板）</h3>
+        <p>用来定位颗粒的带孔板，常见方形、圆形、六边形。透明底板方便垫图纸，多块方板可拼接成大板。</p>
+        <span class="tool-tip">要点：孔位数决定作品尺寸</span>
+      </article>
+      <article class="tool-card">
+        <div class="tool-icon"><span class="iron-ico" aria-hidden="true"><i></i></span></div>
+        <h3>调温熨斗</h3>
+        <p>家用调温熨斗就够用，关键是温度稳定、底面平整。使用时关闭蒸汽，先在废豆上试温更保险。</p>
+        <span class="tool-tip">要点：温度稳定比功率更重要</span>
+      </article>
+      <article class="tool-card">
+        <div class="tool-icon"><span class="paper-ico" aria-hidden="true"><i></i></span></div>
+        <h3>熨烫纸 / 耐高温布</h3>
+        <p>垫在豆子和熨斗之间，防止粘底、让受热更均匀。烘焙油纸或 PTFE 耐高温布都可以替代专用纸。</p>
+        <span class="tool-tip">要点：保持平整，避免压出褶皱</span>
+      </article>
+      <article class="tool-card">
+        <div class="tool-icon"><span class="tweezer-ico" aria-hidden="true"><i></i><i></i></span></div>
+        <h3>镊子与豆笔</h3>
+        <p>镊子负责精细位置的微调与取豆，豆笔 / 豆铲适合大面积快速铺色，两者搭配效率最高。</p>
+        <span class="tool-tip">要点：熨烫前是免费修改窗口</span>
+      </article>
+      <article class="tool-card">
+        <div class="tool-icon"><span class="chart-ico" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <h3>图纸与色卡</h3>
+        <p>把喜欢的像素图转成格子图纸，按手中色号重新配色。先定色再摆豆，能避免中途缺色。</p>
+        <span class="tool-tip">要点：新手控制在 8–12 色以内</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 制作流程 -->
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="section-kicker">03 / HOW TO MAKE</p>
+      <h2>六步完成一件作品</h2>
+      <p>从图纸到成品，按这个顺序走基本不会翻车。其中第 4 步最容易被跳过，却最值得花时间。</p>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <div class="step-num">01</div>
+        <div class="step-body"><h3>选图并转成图纸</h3><p>挑一张像素风或几何感强的图，按底板的孔位数调整格子数（如 29×29、58×58）。新手建议把颜色数量精简到 8–12 色，主体占画面 70–80% 更协调。</p></div>
+      </li>
+      <li class="step">
+        <div class="step-num">02</div>
+        <div class="step-body"><h3>按色号备豆</h3><p>对照图纸数出每种颜色的用量，先挑出来分格放好。把相近色摆在一起，摆豆时拿取更快，也方便随时核对色号。</p></div>
+      </li>
+      <li class="step">
+        <div class="step-num">03</div>
+        <div class="step-body"><h3>在底板上摆豆</h3><p>把图纸垫在透明底板下方，从轮廓或中心开始逐颗放置。深色勾边、浅色铺面，能让人物和小图案更清晰。放错的豆子立刻用镊子挑出来。</p></div>
+      </li>
+      <li class="step">
+        <div class="step-num step-highlight">04</div>
+        <div class="step-body"><h3>熨烫前核对 <span class="mini-badge">关键</span></h3><p>对照图纸逐行检查颜色和位置。这是唯一一个“零成本”修改的窗口——一旦加热，改起来就麻烦得多。确认无误后再进入熨烫环节。</p></div>
+      </li>
+      <li class="step">
+        <div class="step-num">05</div>
+        <div class="step-body"><h3>盖纸熨烫</h3><p>平整地盖上熨烫纸，关闭蒸汽，调至约 120–150℃（以颗粒包装建议为准）。熨斗匀速画圈，让热量覆盖整个画面，一般 10–30 秒即可。</p></div>
+      </li>
+      <li class="step">
+        <div class="step-num">06</div>
+        <div class="step-body"><h3>压平冷却后揭板</h3><p>熨好后保持作品平放，上面压一本厚书等重物，等完全冷却再揭板。趁热拿起来容易变形，这一步决定成品是否平整挺括。</p></div>
+      </li>
+    </ol>
+    <div class="callout callout-warm">
+      <span class="callout-icon" aria-hidden="true">!</span>
+      <div><b>新手最容易踩的坑：</b>急着熨烫、温度一端到底、以及熨完立刻揭板。慢一点，成品率会高很多。</div>
+    </div>
+  </div>
+</section>
+
+<!-- 熨烫技术 -->
+<section class="section section-dark" id="ironing">
+  <div class="wrap">
+    <div class="section-head light">
+      <p class="section-kicker">04 / THE IRONING</p>
+      <h2>核心技术：熨烫</h2>
+      <p>拼豆的质感几乎全由熨烫决定。熨多久、从哪面熨、压多重，都会改变最后的外观和牢固度。</p>
+    </div>
+
+    <div class="param-grid">
+      <div class="param-card"><span class="param-label">温度</span><strong>120–150℃</strong><p>以包装标注为准，先试小样</p></div>
+      <div class="param-card"><span class="param-label">时间</span><strong>10–30 秒</strong><p>宁可多次短时，不要一次久熨</p></div>
+      <div class="param-card"><span class="param-label">蒸汽</span><strong>关闭</strong><p>水分会影响熔合与表面平整</p></div>
+      <div class="param-card"><span class="param-label">手法</span><strong>匀速画圈</strong><p>压力均匀、覆盖完整</p></div>
+    </div>
+
+    <h3 class="subhead">三种熨烫方式</h3>
+    <div class="method-grid">
+      <article class="method-card">
+        <span class="method-tag">平整光泽</span>
+        <h3>正面熨</h3>
+        <p>在成品正面盖熨烫纸直接加热。表面平整光亮、孔洞略微收缩，颜色显得更饱满。</p>
+        <div class="method-use"><b>适合：</b>钥匙扣、冰箱贴、杯垫等需要光滑表面的作品</div>
+      </article>
+      <article class="method-card">
+        <span class="method-tag">颗粒质感</span>
+        <h3>反面熨</h3>
+        <p>隔着熨烫纸从底板一侧加热，正面保留清晰的圆形孔洞，颗粒感与立体感更强。</p>
+        <div class="method-use"><b>适合：</b>像素摆件、装饰画、喜欢“豆感”的作品</div>
+      </article>
+      <article class="method-card featured">
+        <span class="method-tag">推荐新手</span>
+        <h3>双面熨</h3>
+        <p>两面各短时间熨一次，熔合更充分、结构最牢，表面状态介于前两者之间。</p>
+        <div class="method-use"><b>适合：</b>绝大多数作品，尤其是需要承力或长期保存的成品</div>
+      </article>
+    </div>
+
+    <h3 class="subhead">熔合程度怎么判断？</h3>
+    <div class="fuse-levels">
+      <div class="fuse-level">
+        <div class="fuse-visual fuse-light"><i></i><i></i><i></i><i></i></div>
+        <h4>轻熨</h4>
+        <p>孔洞大而清晰，颗粒轮廓完整。连接较脆弱，适合需要保留豆感的摆件。</p>
+      </div>
+      <div class="fuse-level">
+        <div class="fuse-visual fuse-standard"><i></i><i></i><i></i><i></i></div>
+        <h4>标准熔合</h4>
+        <p>孔洞仍可见但缩小，结构牢固、不易散。大多数作品的理想状态。</p>
+      </div>
+      <div class="fuse-level">
+        <div class="fuse-visual fuse-heavy"><i></i><i></i><i></i><i></i></div>
+        <h4>重熨</h4>
+        <p>孔洞基本闭合，表面平滑如塑料片。最结实，但会失去颗粒质感。</p>
+      </div>
+    </div>
+
+    <div class="callout callout-dark">
+      <span class="callout-icon" aria-hidden="true">!</span>
+      <div><b>试温很重要：</b>不同品牌、不同颜色的颗粒熔点略有差异。正式熨之前，用几颗同色废豆试一次，确认温度和时间再动手。</div>
+    </div>
+  </div>
+</section>
+
+<!-- 调整与修复 -->
+<section class="section" id="adjust">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="section-kicker">05 / FIX & ADJUST</p>
+      <h2>调整与修复</h2>
+      <p>出问题不等于失败。大多数情况都能补救，关键是判断作品目前处在哪个阶段。</p>
+    </div>
+    <div class="fix-list">
+      <details class="fix-item" open>
+        <summary><span class="fix-index">01</span><span class="fix-q">豆子位置放错了怎么办？</span><span class="fix-plus" aria-hidden="true"></span></summary>
+        <div class="fix-a"><b>还没熨烫：</b>直接用镊子挑出重放，成本为零。<b>已经轻熨：</b>垫纸局部补热 5–10 秒软化后微调。<b>完全熔合：</b>只能剪下该颗，再用热风枪或熨斗局部加热补接新豆。</div>
+      </details>
+      <details class="fix-item">
+        <summary><span class="fix-index">02</span><span class="fix-q">作品翘曲、边缘卷起来？</span><span class="fix-plus" aria-hidden="true"></span></summary>
+        <div class="fix-a">多半是趁热拿起或冷却不均造成的。把作品放平，压上重物直到完全冷却；局部翘起可隔纸补熨 5–10 秒后立刻压平。</div>
+      </details>
+      <details class="fix-item">
+        <summary><span class="fix-index">03</span><span class="fix-q">一掰就散、连接不牢？</span><span class="fix-plus" aria-hidden="true"></span></summary>
+        <div class="fix-a">说明熔合程度不够。翻面再熨一次，或适当延长熨烫时间、稍微加大压力。检查熨斗温度是否偏低、熨烫纸是否太厚导致传热不足。</div>
+      </details>
+      <details class="fix-item">
+        <summary><span class="fix-index">04</span><span class="fix-q">熨过头，孔洞没了甚至发黄？</span><span class="fix-plus" aria-hidden="true"></span></summary>
+        <div class="fix-a">熔合过度无法完全逆转。轻微变形可冷却后压平修边；发黄或焦痕只能替换豆子重做。下次降低温度、缩短单次时间，分两到三次完成。</div>
+      </details>
+      <details class="fix-item">
+        <summary><span class="fix-index">05</span><span class="fix-q">颜色和图纸对不上？</span><span class="fix-plus" aria-hidden="true"></span></summary>
+        <div class="fix-a">先确认是色号选错还是品牌色差。同名颜色在不同品牌间往往有偏差，同一件作品尽量用同一品牌；需要替换时，选明度和饱和度最接近的色号，并在小样上对比。</div>
+      </details>
+      <details class="fix-item">
+        <summary><span class="fix-index">06</span><span class="fix-q">图纸尺寸和底板不匹配？</span><span class="fix-plus" aria-hidden="true"></span></summary>
+        <div class="fix-a">先数清底板的孔位数，再把图纸等比例缩放到对应格子数。缩小时注意眼睛、文字等最小细节是否还能辨认；必要时简化背景或去掉次要元素，而不是硬塞满格子。</div>
+      </details>
+      <details class="fix-item">
+        <summary><span class="fix-index">07</span><span class="fix-q">边缘毛刺或表面有压痕？</span><span class="fix-plus" aria-hidden="true"></span></summary>
+        <div class="fix-a">完全冷却后用指甲锉或小剪刀修整边缘。压痕通常来自褶皱的熨烫纸，换一张平整的耐高温布重新轻熨一遍即可改善。</div>
+      </details>
+    </div>
+
+    <div class="advance-card">
+      <div class="advance-copy">
+        <span class="advance-kicker">进阶玩法</span>
+        <h3>立体拼豆：从平面到盒子</h3>
+        <p>把底板换成方形板，分别拼出四面与底盖。先用少量豆子“点焊”固定直角，再逐面熔合，最后组装成笔筒、收纳盒。连接处可以多用一两颗豆子做加强点。</p>
+        <ul><li>所有面先摆好再熨，方便核对尺寸</li><li>接缝处采用双面熨，保证承力</li><li>宁可缝隙略松，也不要强行挤压变形</li></ul>
+      </div>
+      <div class="advance-visual" aria-hidden="true">
+        <div class="cube-face front"></div><div class="cube-face side"></div><div class="cube-face top"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 在线试拼 -->
+<section class="section section-alt" id="demo">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="section-kicker">06 / TRY IT YOURSELF</p>
+      <h2>在线试拼</h2>
+      <p>在虚拟底板上点选颜色、放置颗粒，再切换熔合程度看看熨烫会怎样改变质感。支持按住拖动连续铺色，右键擦除。</p>
+    </div>
+    <div class="demo-layout">
+      <div class="demo-main">
+        <div class="demo-toolbar">
+          <span class="demo-label">选择颜色</span>
+          <div class="palette" id="palette" role="group" aria-label="颜色选择"></div>
+        </div>
+        <div class="demo-stage">
+          <div class="demo-board-wrap"><div class="demo-board" id="demoBoard" role="grid" aria-label="虚拟拼豆底板"></div></div>
+          <p class="demo-hint">提示：按住鼠标左键拖动可连续放豆，右键拖动可擦除。</p>
+        </div>
+      </div>
+      <aside class="demo-panel">
+        <h3>熨烫程度</h3>
+        <p class="panel-sub">切换后观察孔洞与颗粒轮廓的变化。</p>
+        <div class="level-switch" id="levelSwitch" role="group" aria-label="熔合程度">
+          <button type="button" data-level="raw" class="active">未熨烫</button>
+          <button type="button" data-level="light">轻熨</button>
+          <button type="button" data-level="standard">标准</button>
+          <button type="button" data-level="heavy">重熨</button>
+        </div>
+        <p class="level-desc" id="levelDesc">颗粒独立立在底板上，此时可以任意调整位置——对应的就是真实制作中的“免费修改窗口”。</p>
+        <h3 class="panel-title">快捷操作</h3>
+        <div class="demo-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="loadSample">载入示例图案</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="mirrorBtn">水平镜像</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="clearBtn">清空底板</button>
+        </div>
+        <div class="panel-note"><b>关于调整：</b>镜像和清空只改变布局，对应真实制作中“熨烫前重摆”。一旦熨到标准熔合以上，位置就基本固定了。</div>
+        <div class="demo-status" id="demoStatus">已放置 0 颗 · 未熨烫</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 常见问题 -->
+<section class="section" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="section-head faq-head">
+      <p class="section-kicker">07 / FAQ</p>
+      <h2>常见问题</h2>
+      <p>还有疑问？先看看这里有没有答案。</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>拼豆和串珠、黏土有什么区别？<span class="fix-plus" aria-hidden="true"></span></summary>
+        <div>串珠靠线穿起来，黏土靠塑形风干；拼豆则是靠加热让颗粒彼此熔合，成品是一整片轻质塑料，平整、可水洗、不易褪色。</div>
+      </details>
+      <details class="faq-item">
+        <summary>没有专用熨斗，家用熨斗可以吗？<span class="fix-plus" aria-hidden="true"></span></summary>
+        <div>可以。家用调温熨斗完全够用，重点是关闭蒸汽、温度可控、底面干净平整。使用前务必垫熨烫纸，避免熔化的塑料粘到熨斗底板上。</div>
+      </details>
+      <details class="faq-item">
+        <summary>为什么我的作品一掰就断？<span class="fix-plus" aria-hidden="true"></span></summary>
+        <div>通常是熨烫时间不够、温度偏低，或熨烫纸过厚导致传热不足。翻面补熨一次并压平冷却，大多能解决。别把“轻熨”当成最终状态。</div>
+      </details>
+      <details class="faq-item">
+        <summary>成品可以水洗吗？<span class="fix-plus" aria-hidden="true"></span></summary>
+        <div>可以。拼豆材质本身不吸水，用清水和中性洗涤剂轻轻擦洗后阴干即可。避免长时间浸泡、高温烘干和用力弯折。</div>
+      </details>
+      <details class="faq-item">
+        <summary>孩子多大可以开始玩？<span class="fix-plus" aria-hidden="true"></span></summary>
+        <div>摆豆环节一般 5–6 岁就可以尝试，锻炼耐心和配色；熨烫涉及高温，建议 10 岁以上并在成人陪同下操作，全程保持通风。</div>
+      </details>
+      <details class="faq-item">
+        <summary>图纸要去哪里找、怎么做？<span class="fix-plus" aria-hidden="true"></span></summary>
+        <div>可以使用现成的像素图纸，也可以把照片转成像素风后按颜色数精简。关键是按手中色号重新配色，并让格子数与底板孔位对应。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 开源信息 -->
+<section class="section" id="opensource">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="section-kicker">08 / OPEN SOURCE</p>
+      <h2>开源信息</h2>
+      <p>这是一个零依赖的静态站点，可以直接部署到 GitHub Pages。版本、协议与仓库地址集中维护，方便二次开发。</p>
+    </div>
+    <div class="os-grid">
+      <div class="os-main">
+        <div class="os-badge-row">
+          <span class="os-badge os-badge-version" data-project-version>v1.0.0</span>
+          <span class="os-badge os-badge-license" data-project-license>MIT</span>
+          <span class="os-badge os-badge-status">首个公开版本</span>
+        </div>
+        <dl class="os-meta">
+          <div><dt>当前版本</dt><dd data-project-version>v1.0.0</dd></div>
+          <div><dt>发布日期</dt><dd data-project-date>2026-12-16</dd></div>
+          <div><dt>开源协议</dt><dd data-project-license>MIT License</dd></div>
+          <div><dt>技术栈</dt><dd>原生 HTML / CSS / JavaScript</dd></div>
+          <div><dt>外部依赖</dt><dd>无</dd></div>
+          <div><dt>部署方式</dt><dd>静态托管 / GitHub Pages</dd></div>
+        </dl>
+        <div class="os-actions">
+          <a class="btn btn-primary" data-project-repo href="#opensource">仓库地址待配置</a>
+          <a class="btn btn-ghost" href="CHANGELOG.md">查看更新日志</a>
+          <a class="btn btn-ghost" href="README.md">阅读项目说明</a>
+        </div>
+        <p class="os-note">提示：创建 GitHub 仓库后，只需在 <code>script.js</code> 顶部的 <code>PROJECT.repo</code> 填入仓库地址，页面上的所有链接与版本号会自动同步。</p>
+      </div>
+      <aside class="os-side">
+        <h3>v1.0.0 包含什么</h3>
+        <ul>
+          <li>完整的拼豆入门内容与交互式试拼板</li>
+          <li>响应式布局，支持手机与桌面浏览</li>
+          <li>纯 CSS 绘制视觉元素，无图片与第三方库依赖</li>
+          <li>开源所需 README、协议、更新日志与贡献指南</li>
+        </ul>
+        <div class="os-side-foot"><span data-project-version>v1.0.0</span> · <span data-project-date>2026-12-16</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 安全提示 -->
+<section class="safety">
+  <div class="wrap safety-inner">
+    <div class="safety-icon" aria-hidden="true">!</div>
+    <div>
+      <h2>安全第一</h2>
+      <p>熨烫时请保持通风，不要离开正在加热的熨斗；务必垫熨烫纸、关闭蒸汽。儿童进行熨烫操作时必须有成人陪同，加热后的底板和作品也需要小心烫手。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-col footer-about">
+      <div class="footer-brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> 拼豆实验室 <span class="version-pill" data-project-version>v1.0.0</span></div>
+      <p>一颗豆子的完整指南 · 排列、加热、熔合，把想象固定在掌心。</p>
+    </div>
+    <div class="footer-col">
+      <h4>站点导航</h4>
+      <a href="#about">认识拼豆</a>
+      <a href="#tools">材料工具</a>
+      <a href="#process">制作流程</a>
+      <a href="#ironing">熨烫技术</a>
+      <a href="#adjust">调整修复</a>
+      <a href="#demo">在线试拼</a>
+    </div>
+    <div class="footer-col">
+      <h4>项目信息</h4>
+      <p>版本：<span data-project-version>v1.0.0</span></p>
+      <p>更新：<span data-project-date>2026-12-16</span></p>
+      <p>协议：<span data-project-license>MIT</span></p>
+      <a data-project-repo href="#opensource">仓库地址待配置</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <div class="footer-legal">
+      <span>© 2026 拼豆实验室 · 以 MIT 协议开源</span>
+      <span class="footer-beian">
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">沪ICP备2026037898号-1</a>
+        <span class="sep">|</span>
+        <a href="https://beian.mps.gov.cn/#/query/webSearch?code=31011502407411" target="_blank" rel="noopener">沪公网安备31011502407411号</a>
+      </span>
+    </div>
+    <a href="#top" class="back-top">回到顶部 ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
