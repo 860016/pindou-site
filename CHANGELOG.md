@@ -1,6 +1,15 @@
 # 更新日志
 
-本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 规范，版本号采用语义化版本（SemVer）。
+本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 规范，版本号采用语义化版本（SemVer），并与项目本体 `pindou-lab` 的版本号对齐。
+
+## [v1.2.6] - 2026-12-17
+
+### 变更
+
+- 开源信息区仓库地址由误建的 `pindou-site` 更正为项目本体 `https://github.com/860016/pindou-lab`
+- 版本号与项目本体对齐至 v1.2.6
+- 新增项目官网入口 `https://pd.bestu.top/`，在开源信息区、导航按钮与页脚同步展示
+- 元数据统一由 `script.js` 的 `PROJECT` 对象注入（新增 `site` 字段）
 
 ## [v1.0.0] - 2026-12-16
 
@@ -20,4 +29,5 @@
 - 视觉元素由 CSS 绘制，无外部图片、字体或脚本依赖
 - 可直接双击打开，或使用任意静态服务器托管
 
-[v1.0.0]: https://github.com/860016/pindou-site/releases/tag/v1.0.0
+[v1.2.6]: https://github.com/860016/pindou-lab/releases/tag/v1.2.6
+[v1.0.0]: https://github.com/860016/pindou-lab/releases/tag/v1.0.0

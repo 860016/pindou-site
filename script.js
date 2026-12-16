@@ -4,11 +4,12 @@
 
   /* 项目元数据：发版时只需修改这里，页面上的版本号与仓库链接会自动同步 */
   var PROJECT = {
-    name: '拼豆研究所',
-    version: 'v1.0.0',
-    date: '2026-12-16',
+    name: '拼豆实验室',
+    version: 'v1.2.6',
+    date: '2026-12-17',
     license: 'MIT',
-    repo: 'https://github.com/860016/pindou-site'
+    site: 'https://pd.bestu.top/',
+    repo: 'https://github.com/860016/pindou-lab'
   };
 
   ['version', 'date', 'license'].forEach(function (key) {
@@ -23,6 +24,11 @@
       link.textContent = '仓库地址待配置';
       link.setAttribute('aria-disabled', 'true');
       link.classList.add('btn-pending');
+    }
+  });
+  document.querySelectorAll('[data-project-site]').forEach(function (link) {
+    if (PROJECT.site) {
+      link.href = PROJECT.site;
     }
   });
 
