@@ -1,11 +1,11 @@
-/* 拼豆研究所 · 交互脚本 */
+/* 1K拼豆图纸实验室 · 交互脚本 */
 (function () {
   'use strict';
 
   /* 项目元数据：发版时只需修改这里，页面上的版本号与仓库链接会自动同步 */
   var PROJECT = {
-    name: '拼豆实验室',
-    version: 'v1.2.6',
+    name: '1K拼豆图纸实验室',
+    version: 'v1.2.7',
     date: '2026-12-17',
     license: 'MIT',
     site: 'https://pd.bestu.top/',

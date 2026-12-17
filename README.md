@@ -1,10 +1,10 @@
-# 拼豆研究所 · 项目介绍官网
+# 1K拼豆图纸实验室 · 项目介绍官网
 
-> 一颗豆子的完整指南 —— 拼豆图纸实验室（Fuse Beads）的项目介绍官网
+> 一颗豆子的完整指南 —— 1K拼豆图纸实验室（Fuse Beads）的项目介绍官网
 >
 > 项目官网：https://pd.bestu.top/ · 源码仓库：https://github.com/860016/pindou-lab
 
-![版本](https://img.shields.io/badge/version-v1.2.6-ff6b83?style=flat-square)
+![版本](https://img.shields.io/badge/version-v1.2.7-ff6b83?style=flat-square)
 ![协议](https://img.shields.io/badge/license-MIT-1fb8a6?style=flat-square)
 ![技术栈](https://img.shields.io/badge/stack-HTML%20%2F%20CSS%20%2F%20JS-8b7cf6?style=flat-square)
 ![依赖](https://img.shields.io/badge/dependencies-none-ffc247?style=flat-square)
@@ -52,7 +52,7 @@ pindou-site/
 
 | 项目 | 内容 |
 | --- | --- |
-| 当前版本 | v1.2.6（与项目本体版本对齐） |
+| 当前版本 | v1.2.7（与项目本体版本对齐） |
 | 更新日期 | 2026-12-17 |
 | 开源协议 | MIT License |
 | 技术栈 | 原生 HTML / CSS / JavaScript |
