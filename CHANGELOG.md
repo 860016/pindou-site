@@ -2,6 +2,12 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 规范，版本号采用语义化版本（SemVer），并与项目本体 `pindou-lab` 的版本号对齐。
 
+## [v1.2.8] - 2026-12-17
+
+### 变更
+
+- 版本号与项目本体打包版本对齐至 v1.2.8
+
 ## [v1.2.7] - 2026-12-17
 
 ### 变更
@@ -36,6 +42,7 @@
 - 视觉元素由 CSS 绘制，无外部图片、字体或脚本依赖
 - 可直接双击打开，或使用任意静态服务器托管
 
+[v1.2.8]: https://github.com/860016/pindou-lab/releases/tag/v1.2.8
 [v1.2.7]: https://github.com/860016/pindou-lab/releases/tag/v1.2.7
 [v1.2.6]: https://github.com/860016/pindou-lab/releases/tag/v1.2.6
 [v1.0.0]: https://github.com/860016/pindou-lab/releases/tag/v1.0.0
